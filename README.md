@@ -121,6 +121,6 @@ This prevents empty or invalid entries.
 ---
 
 ## ❤️ Author
-Your Name Here
+Your Name :- Harsh vardhan
 
 Feel free to update the README as your app grows!
